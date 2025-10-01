@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shubham Art - Jewelry Design</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900">
+
+  <!-- Header -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="container mx-auto px-4 py-6 flex items-center justify-between">
+      <div class="flex items-center space-x-4">
+        <div class="w-12 h-12 bg-indigo-600 rounded-full flex items-center justify-center">
+          <span class="text-white font-bold text-lg">SA</span>
+        </div>
+        <h1 class="text-2xl font-bold">Shubham Art</h1>
+      </div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#home" class="hover:text-indigo-600">Home</a>
+        <a href="#portfolio" class="hover:text-indigo-600">Portfolio</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-gray-100 py-20 text-center">
+    <h2 class="text-4xl font-bold mb-4">Premium CAD Jewelry Design</h2>
+    <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+      Creating exquisite custom jewelry designs with precision CAD technology and artistic craftsmanship
+    </p>
+    <a href="#portfolio" class="px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">View Portfolio</a>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Featured Designs</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Example Card -->
+        <div class="bg-white rounded-lg shadow overflow-hidden">
+          <img src="https://placeholder-image-service.onrender.com/image/400x400?prompt=Elegant diamond engagement ring&id=1" class="w-full h-64 object-cover" alt="Ring"/>
+          <div class="p-4">
+            <h3 class="font-semibold">Diamond Engagement Ring</h3>
+            <p class="text-gray-500 text-sm">Platinum setting with custom filigree</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow overflow-hidden">
+          <img src="https://placeholder-image-service.onrender.com/image/400x400?prompt=Luxury bracelet&id=2" class="w-full h-64 object-cover" alt="Bracelet"/>
+          <div class="p-4">
+            <h3 class="font-semibold">Sapphire & Diamond Bracelet</h3>
+            <p class="text-gray-500 text-sm">18k white gold luxury design</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow overflow-hidden">
+          <img src="https://placeholder-image-service.onrender.com/image/400x400?prompt=Geometric pendant&id=3" class="w-full h-64 object-cover" alt="Pendant"/>
+          <div class="p-4">
+            <h3 class="font-semibold">Geometric Pendant Necklace</h3>
+            <p class="text-gray-500 text-sm">Contemporary design with onyx</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-gray-100 py-16">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-6">About Our Studio</h2>
+        <p class="text-gray-600 mb-4">
+          With over 15 years of experience in CAD jewelry design, we combine traditional craftsmanship with cutting-edge technology.
+        </p>
+        <ul class="space-y-2 text-gray-700">
+          <li>✔ Custom CAD Design Services</li>
+          <li>✔ 3D Printing & Prototyping</li>
+          <li>✔ Expert Metalworking</li>
+          <li>✔ Stone Setting & Finishing</li>
+        </ul>
+      </div>
+      <img src="https://placeholder-image-service.onrender.com/image/600x600?prompt=CAD jewelry designer&id=studio" class="rounded-lg shadow"/>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16">
+    <div class="container mx-auto px-4 max-w-md">
+      <h2 class="text-3xl font-bold text-center mb-12">Get In Touch</h2>
+      <form class="space-y-4 bg-white p-6 rounded-lg shadow">
+        <div>
+          <label class="block mb-1">Name</label>
+          <input type="text" class="w-full border rounded px-3 py-2" required/>
+        </div>
+        <div>
+          <label class="block mb-1">Email</label>
+          <input type="email" class="w-full border rounded px-3 py-2" required/>
+        </div>
+        <div>
+          <label class="block mb-1">Message</label>
+          <textarea class="w-full border rounded px-3 py-2" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 border-t border-gray-200 py-8 text-center text-sm text-gray-600">
+    © 2024 Shubham Art. All rights reserved.
+  </footer>
+
+</body>
+</html>
